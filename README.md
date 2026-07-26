@@ -1,5 +1,3 @@
-# Thiranex Data Analytics Internship Project
-
 ## Exploratory Data Analysis (EDA) Project
 **File:** `Task3_EDA_Data_Analytics.ipynb`
 
